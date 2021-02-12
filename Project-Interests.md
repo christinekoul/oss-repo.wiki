@@ -5,5 +5,20 @@ I want my project to solve the issue of picking out something to watch with a gr
 ## 1.3
 ![lateximage](https://github.com/christinekoul/oss-repo/blob/master/labs/lab-03/images/lateximage1.png)
 
+```latex
+$\sqrt{1+2 \sqrt{1+3 \sqrt{1+4 \sqrt{1 + ...}}}}$. 
+
+$\sqrt{2}^{\sqrt{2}^{\sqrt{2}^{\sqrt{2}...}}}$
+```
+
 ## 1.4
-![lateximage](labs/lab-03/images/lateximage2.png)
+![lateximage](https://github.com/christinekoul/oss-repo/blob/master/labs/lab-03/images/kvtdehlh.png)
+
+````latex
+$\begin{bmatrix}
+1 & 1 & 1 & 1\\
+-1 & 1 & -1 & 1\\
+-1 & -1 & 1 & 1\\
+1 & -1 & -1 & 1
+\end{bmatrix}$
+````
